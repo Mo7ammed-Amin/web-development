@@ -1,0 +1,24 @@
+
+h1 {
+    color: black;
+}
+h2 {    
+    color: red;
+}
+h3 {
+    color: blue;
+}
+p{
+    color: black;
+}
+.fcbarcelonaa {
+    background-image: url('/oefening02/images/fcb.jpg');
+    background-size: cover;  /* Zorgt ervoor dat de afbeelding het volledige element bedekt */
+    background-position: center ; /* Zorgt ervoor dat de afbeelding gecentreerd is */
+    height: 300px;  /* Voeg een hoogte toe zodat de achtergrond zichtbaar is */
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+    color: white;  /* Zorg ervoor dat de tekst leesbaar is tegen de achtergrond */
+    text-align: center;
+}
